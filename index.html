@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello</title>
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", () => {
+
+            const buttonSound = document.getElementById("buttonSound");
+
+            buttonSound.addEventListener("click", () => {
+
+                document.body.style.backgroundImage = "url('./jumpscare.png')";
+                document.body.style.backgroundSize = "cover";
+                document.body.style.backgroundPosition = "center";
+                document.body.style.backgroundRepeat = "no-repeat";
+
+                buttonSound.style.display = "none";
+
+                const audio = new Audio("./Jumpscare.mp3");
+                audio.play();
+
+            });
+
+        });
+
+    </script>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background-color: #121212;
+
+            font-family: Arial, Helvetica, sans-serif;
+
+            transition: background-image 0.3s ease;
+        }
+
+        #buttonSound {
+            padding: 18px 32px;
+
+            border: none;
+            border-radius: 15px;
+
+            cursor: pointer;
+
+            background-color: crimson;
+
+            color: white;
+
+            font-size: 1.1rem;
+            font-weight: bold;
+
+            transition:
+                transform 0.3s,
+                box-shadow 0.3s,
+                background-color 0.3s;
+        }
+
+        #buttonSound:hover {
+            transform: scale(1.05);
+
+            background-color: rgb(240, 30, 72);
+
+            box-shadow: 0 0 20px rgba(220, 20, 60, 0.7);
+        }
+
+        #buttonSound:active {
+            transform: scale(0.95);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <button id="buttonSound">
+        Don't click me!
+    </button>
+
+</body>
+
+</html>
