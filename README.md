@@ -30,7 +30,7 @@ Durante o desenvolvimento deste projeto foram praticados os seguintes conceitos:
 1. Clone este repositório:
 
 ```bash
-git clone <url-do-repositorio>
+git clone <https://github.com/joaohpr/JumpScare.git>
 ```
 
 2. Abra o projeto em seu editor de código.
